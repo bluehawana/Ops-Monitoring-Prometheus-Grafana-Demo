@@ -31,7 +31,7 @@ Each server gets a JSON file that lists only what that server runs. Edits take e
 
 ```json
 {
-  "window": { "dayOfWeek": "Sunday", "startHour": 17, "endHour": 21 },
+  "window": { "dayOfWeek": "Saturday", "startHour": 2, "endHour": 6 },
   "domain": "corp.example.test",
   "windowsServices": [ "App Backend Host", "App Messaging Host" ],
   "iis": { "service": "W3SVC", "appPools": [ "App Pool" ] }
